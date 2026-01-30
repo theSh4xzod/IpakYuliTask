@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Ipak Yuli Mobile (Cards Screen)</string>
+
+    <!-- Network Error Messages -->
+    <string name="error_bad_request">Bad request!</string>
+    <string name="error_unauthorized">Unauthorized!</string>
+    <string name="error_forbidden">Forbidden!</string>
+    <string name="error_not_found">Not found!</string>
+    <string name="error_internal_server">Internal server error!</string>
+    <string name="error_unknown">Unknown error!</string>
+    <string name="error_internet_connection">Internet connection error!</string>
+    <string name="error_unknown_occurred">Unknown error occurred!</string>
+
+    <!-- Card Vendor Names -->
+    <string name="vendor_visa">Visa</string>
+    <string name="vendor_mastercard">Mastercard</string>
+    <string name="vendor_humo">Humo</string>
+    <string name="vendor_uzcard">Uzcard</string>
+
+    <!-- UI Texts -->
+    <string name="title_cards_and_wallets">Cards and wallet</string>
+    <string name="title_loans">Loans</string>
+    <string name="title_deposits">Deposits</string>
+    <string name="title_search">Search</string>
+    <string name="title_my_home">My home</string>
+    <string name="subtitle_favourites">Favourites</string>
+    <string name="subtitle_my_cards">My cards</string>
+    <string name="subtitle_banking_services">Banking services</string>
+    <string name="subtitle_useful">Useful</string>
+    <string name="subtitle_transaction_history">Transaction history</string>
+    <string name="subtitle_pay_for_phone">Pay for phone</string>
+    <string name="subtitle_my_accounts">My accounts</string>
+
+    <string name="set_up">Set up</string>
+    <string name="all">All</string>
+
+    <string name="total_balance">Total balance</string>
+    <string name="balance_hidden">Balance hidden</string>
+    <string name="card_is_blocked">Card is blocked</string>
+
+
+    <string name="action_add_card">Add card</string>
+    <string name="action_order_card">Order a card</string>
+    <string name="action_open_virtual_card">Open virtual card</string>
+
+</resources>
